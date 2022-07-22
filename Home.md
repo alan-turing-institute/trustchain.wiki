@@ -4,7 +4,8 @@ Welcome to the trustchain wiki.
 
 ## Trustchain overview
 
-[[Trustchain proposal | Trustchain-proposal]]
+* [[Trustchain proposal | Trustchain-proposal]]
+* [Q&A Discussion](https://github.com/alan-turing-institute/trustworthy-id/discussions/316)
 
 ## Phase 0
 
