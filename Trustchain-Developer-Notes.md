@@ -181,7 +181,7 @@ and write it to a file:
 
 - Now post the content of the new DID [using curl](https://superuser.com/questions/149329/what-is-the-curl-command-line-syntax-to-do-a-post-request):
 ```
-curl --tr-encoding -X POST -v -# -o output -T ./create-request-body.json -H "Content-Type: application/json; charset=utf-8" http://localhost:3000/operations
+curl --tr-encoding -X POST -v -# -o output -T ~/ion/test_publish/request-body-EiAzt3kr6iE8iOSyrrnHEEvqTwA9L0G5TyHyKWXU_MY67w.json -H "Content-Type: application/json; charset=utf-8" http://localhost:3000/operations
 ```
 ```
 *   Trying 127.0.0.1...
