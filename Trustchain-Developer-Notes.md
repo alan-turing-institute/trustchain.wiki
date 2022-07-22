@@ -1,11 +1,13 @@
-## Subscription details
+# Using ION
+
+### Subscription details
 
 - Subscription: `MOSIP Development`
 - Subscription ID: `a8604fcd-7cc8-4801-a975-a4b777a179a4`
 - Resource group: `ION_group`
 - VM: `ION`
 
-## Set-up for ION running
+### Instructions for ION running
 
 Recommend using tmux to get panes like TODO: add image.
 
