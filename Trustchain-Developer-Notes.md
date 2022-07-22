@@ -8,7 +8,8 @@
 - VM: `ION`
 
 ### Instructions for ION running
-
+TODO: note on how to start up VM on Azure portal.
+TODO: note that we remember to shut down VM in the evening.
 Recommend using tmux to get panes like TODO: add image.
 
 1. **Login:** `ssh ionuser@51.104.16.53`
