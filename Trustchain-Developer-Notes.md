@@ -10,7 +10,14 @@
 ### Instructions for ION running
 TODO: note on how to start up VM on Azure portal.
 TODO: note that we remember to shut down VM in the evening.
-Recommend using tmux to get panes like TODO: add image.
+Recommended using tmux to get panes
+TODO: add image and
+
+#### Basic set-up
+- Terminal/tmux
+  - 
+- VS code for editting documents
+
 
 1. **Login:** `ssh ionuser@51.104.16.53`
 1. **Start IPFS:** `ipfs daemon`
