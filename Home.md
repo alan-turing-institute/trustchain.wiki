@@ -11,4 +11,5 @@ Welcome to the trustchain wiki.
 
  - [[Trustchain use cases | Trustchain-use-cases]]
  - [[Trustchain design principles | Trustchain-design-principles]]
+ - [[Trustchain technical notes | Trustchain-Technical-Notes]]
  - [[Comparison between Trustchain and EIDAS | Trustchain-comparison-eidas]]
