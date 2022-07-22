@@ -66,7 +66,7 @@ ion operation create
 
 This yields something that looks like:
 
-```json
+```text
 DID: did:ion:EiDqmkY_CG6h9rudRXt94wuQJj8G69q32Kh1G9PbWJCnFw
 
 Recovery private key saved as: EiDqmkY_CG6h9rudRXt94wuQJj8G69q32Kh1G9PbWJCnFw-RecoveryPrivateKey.json
@@ -138,7 +138,7 @@ Document delta:
 }
 ```
 
-To publish the DID, you take the request body:
+- To publish the DID, you take the request body:
 ```json
 {
   "type": "create",
@@ -173,4 +173,36 @@ To publish the DID, you take the request body:
 and write it to a file:
 ```
 ~/ion/test_publish/create-request-body_EiAzt3kr6iE8iOSyrrnHEEvqTwA9L0G5TyHyKWXU_MY67w.json
+```
+
+- Now post the content of the new DID [using curl](https://superuser.com/questions/149329/what-is-the-curl-command-line-syntax-to-do-a-post-request):
+```
+curl --tr-encoding -X POST -v -# -o output -T ./create-request-body.json -H "Content-Type: application/json; charset=utf-8" http://localhost:3000/operations
+```
+```
+*   Trying 127.0.0.1...
+* TCP_NODELAY set
+* Connected to localhost (127.0.0.1) port 3000 (#0)
+> POST /operations HTTP/1.1
+> Host: localhost:3000
+> User-Agent: curl/7.58.0
+> Accept: */*
+> Connection: TE
+> TE: gzip
+> Content-Type: application/json; charset=utf-8
+> Content-Length: 788
+> Expect: 100-continue
+>
+< HTTP/1.1 100 Continue
+} [788 bytes data]
+* We are completely uploaded and fine
+########################################################################### 100.0%< HTTP/1.1 200 OK
+< Content-Type: application/json; charset=utf-8
+< Content-Length: 824
+< Date: Mon, 18 Jul 2022 14:15:32 GMT
+< Connection: keep-alive
+< Keep-Alive: timeout=5
+<
+{ [824 bytes data]
+########################################################################### 100.0%* Connection #0 to host localhost left intact
 ```
