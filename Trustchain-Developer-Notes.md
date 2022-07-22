@@ -137,6 +137,10 @@ Document delta:
  ]
 }
 ```
+This file can be redirected instead:
+```
+ion operation create > ~/ion/test_publish/create-request-body
+```
 
 - To publish the DID, you take the request body:
 ```json
@@ -172,7 +176,7 @@ Document delta:
 ```
 and write it to a file:
 ```
-~/ion/test_publish/create-request-body_EiAzt3kr6iE8iOSyrrnHEEvqTwA9L0G5TyHyKWXU_MY67w.json
+~/ion/test_publish/request-body-EiAzt3kr6iE8iOSyrrnHEEvqTwA9L0G5TyHyKWXU_MY67w.json
 ```
 
 - Now post the content of the new DID [using curl](https://superuser.com/questions/149329/what-is-the-curl-command-line-syntax-to-do-a-post-request):
