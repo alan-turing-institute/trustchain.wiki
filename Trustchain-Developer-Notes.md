@@ -172,5 +172,5 @@ To publish the DID, you take the request body:
 ```
 and write it to a file:
 ```
-~/ion/test_publish/
+~/ion/test_publish/create-request-body_EiAzt3kr6iE8iOSyrrnHEEvqTwA9L0G5TyHyKWXU_MY67w.json
 ```
