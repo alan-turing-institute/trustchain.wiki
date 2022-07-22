@@ -65,7 +65,8 @@ Inside `~/ion`
 ion operation create
 
 This yields something that looks like:
-```
+
+```json
 DID: did:ion:EiDqmkY_CG6h9rudRXt94wuQJj8G69q32Kh1G9PbWJCnFw
 
 Recovery private key saved as: EiDqmkY_CG6h9rudRXt94wuQJj8G69q32Kh1G9PbWJCnFw-RecoveryPrivateKey.json
