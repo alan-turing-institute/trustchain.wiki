@@ -15,10 +15,9 @@ TODO: add image and
 
 #### Basic set-up
 - Terminal/tmux
-  - 
 - VS code for editting documents
 
-
+#### Steps
 1. **Login:** `ssh ionuser@51.104.16.53`
 1. **Start IPFS:** `ipfs daemon`
     - Note: this hogs the shell
@@ -53,8 +52,18 @@ TODO: add image and
     cd ~/ion
     npm run core
     ```
+**The `npm run core` and `npm run bitcoin` must be started in this order.**
 1. **Test** by navigating [here](http://51.104.16.53:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw), or:
     ```
     curl http://localhost:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw | json_pp
     ```
 **Note:** This does not work from Turing wifi because the link is not https
+
+### Create a DID
+Inside `~/ion`
+```
+ion operation create
+```
+
+This yields:
+
