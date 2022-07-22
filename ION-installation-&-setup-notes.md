@@ -1,5 +1,3 @@
-# ION installation & setup notes
-
 Subscription: `MOSIP Development`
 Subscription ID: `a8604fcd-7cc8-4801-a975-a4b777a179a4`
 Resource group: `ION_group`
