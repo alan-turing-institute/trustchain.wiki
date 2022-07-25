@@ -51,6 +51,7 @@ TODO: add image and
     ```
     npm run bitcoin >> .out_todays_date &
     ```
+    Once you have a hash for a transaction later, you can find it e.g. [here](https://blockstream.info/testnet/tx/54efd9eb19555f3101f3be44be57dd1244445afcece1e474d4596579b47fb07e).
 1. **Start ION core service** (hogs the shell)
     ```
     cd ~/ion
