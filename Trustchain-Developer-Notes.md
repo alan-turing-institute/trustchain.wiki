@@ -47,6 +47,10 @@ TODO: add image and
     ```
     - If you get an `ECONNREFUSED` error, make sure bitcoind has started and is listening on the expected port.
     - If the `loadwallet` jRPC call fails, see the comments in [#379](https://github.com/alan-turing-institute/trustworthy-id/issues/379) (but the Temporary workaround above should avoid it).
+    - Once this is successful, it is better to store on disk so you can retrieve the transaction hash for later check. E.g.:
+    ```
+    npm run bitcoin >> .out_todays_date &
+    ```
 1. **Start ION core service** (hogs the shell)
     ```
     cd ~/ion
