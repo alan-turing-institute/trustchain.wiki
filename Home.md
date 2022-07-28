@@ -20,6 +20,6 @@ Welcome to the trustchain wiki.
 * [[ION developer notes | Trustchain-Developer-Notes]]
 
 ## Communication
-* Tech Talk Part 1: Public Key Cryptography (July 5th 2022)
+* [[Tech Talk Part 1: Public Key Cryptography (July 5th 2022) | tech_talk_part_1]]
 * Tech Talk Part 2: Web Public Key Infrastructure (July 19th 2022)
 * Tech Talk Part 3: Trustchain (TBD)
