@@ -21,5 +21,5 @@ Welcome to the trustchain wiki.
 
 ## Communication
 * [[Tech Talk Part 1: Public Key Cryptography (July 5th 2022) | tech_talk_part_1]]
-* Tech Talk Part 2: Web Public Key Infrastructure (July 19th 2022)
-* Tech Talk Part 3: Trustchain (TBD)
+* [[Tech Talk Part 2: Web Public Key Infrastructure (July 19th 2022) | tech_talk_part_2]]
+* [[Tech Talk Part 3: Trustchain (TBD) | tech_talk_part_3]]
