@@ -1,21 +1,3 @@
----
-type: slide
-slideOptions:
-  theme: white
-  transition: slide
----
-
-<style>
-.reveal {
-  font-size: 28px;
-}
-mark.red {
-    color:#ff0000;
-    background: none;
-}
-</style>
-
-
 # Trustchain Update
 
 _TDI Research and Development Stand-Up, July 28th 2022_
