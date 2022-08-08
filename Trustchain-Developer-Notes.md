@@ -19,14 +19,14 @@ TODO: add image and
 
 #### Steps
 1. **Login:** `ssh ionuser@51.104.16.53`
-1. **Start IPFS:** `ipfs daemon`
+2. **Start IPFS:** `ipfs daemon`
     - Note: this hogs the shell
     - Stop: `ipfs shutdown`
-1. **[Start Mongo DB](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/#start-mongodb):** `sudo systemctl start mongod`
+3. **[Start Mongo DB](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/#start-mongodb):** `sudo systemctl start mongod`
     - Check status: `sudo systemctl status mongod`
     - Stop: `sudo systemctl stop mongod`
     - Restart: `sudo systemctl restart mongod`
-1. **Start Bitcoin core v0.20.1 (on testnet):** 
+4. **Start Bitcoin core v0.20.1 (on testnet):** 
 `bitcoind -daemon`
     - Note: `bitcoind` is an alias for `~/bitcoin/bitcoin-0.20.1/bin/bitcoind -conf=/data/bitcoin.conf -daemon`
     - Or to reindex (may take >1 hour): `bitcoind -conf=/data/bitcoin.conf -reindex-chainstate`
@@ -37,28 +37,26 @@ TODO: add image and
     - Stop: `bitcoin-cli stop`
     - Note: `bitcoin-cli` is an alias for `~/bitcoin/bitcoin-0.20.1/bin/bitcoin-cli -conf=/data/bitcoin.conf`
     - Check which port bitcoind is listening on: `netstat -tulpn | grep 'bitcoind'`. Should be 18333 for testnet (8333 for mainnet).
-1. **Temporary workaround** for this [upstream issue](https://github.com/decentralized-identity/ion/issues/276)    
+5. **Temporary workaround** for this [upstream issue](https://github.com/decentralized-identity/ion/issues/276)    
     - Nothing to do here (just a note). With a slightly modified `BitcoinClient.js` (see [#379](https://github.com/alan-turing-institute/trustworthy-id/issues/379#issuecomment-1180866458)), and an updated `bitcoin.conf` to load the `sidetreeDefaultWallet` wallet on startup to workaround the `loadwallet` issue.
     - Can check with `bitcoin-cli listwallets`
-1. **Start the ION bitcoin service** (hogs the shell)
+6. **Start the ION bitcoin service** (hogs the shell)
     ```
     cd ~/ion
-    npm run bitcoin
+    npm run bitcoin >> .out_<DDMMYY> &
     ```
     - If you get an `ECONNREFUSED` error, make sure bitcoind has started and is listening on the expected port.
     - If the `loadwallet` jRPC call fails, see the comments in [#379](https://github.com/alan-turing-institute/trustworthy-id/issues/379) (but the Temporary workaround above should avoid it).
-    - Once this is successful, it is better to store on disk so you can retrieve the transaction hash for later check. E.g.:
-    ```
-    npm run bitcoin >> .out_todays_date &
-    ```
+    - Once this is successful, you can retrieve the transaction hash for later check.
     Once you have a hash for a transaction later, you can find it e.g. [here](https://blockstream.info/testnet/tx/54efd9eb19555f3101f3be44be57dd1244445afcece1e474d4596579b47fb07e).
-1. **Start ION core service** (hogs the shell)
+7. **Start ION core service** (hogs the shell)
     ```
     cd ~/ion
-    npm run core
+    npm run core >> .out_core_<DDMMYY> &
     ```
 **The `npm run core` and `npm run bitcoin` must be started in this order.**
-1. **Test** by navigating [here](http://51.104.16.53:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw), or:
+
+8. **Test** by navigating [here](http://51.104.16.53:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw), or:
     ```
     curl http://localhost:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw | json_pp
     ```
