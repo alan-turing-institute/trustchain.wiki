@@ -62,6 +62,16 @@ TODO: add image and
     ```
 **Note:** This does not work from Turing wifi because the link is not https
 
+### Working on local machine
+You can use your local machine to work with the ION server on the VM by port forwarding:
+```
+ssh -N -L 3000:localhost:3000 ionuser@51.104.16.53
+```
+And test by running a resolution on your local machine:
+```
+curl http://localhost:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw | json_pp
+```
+
 ### Create a DID
 Inside `~/ion`
 ```
