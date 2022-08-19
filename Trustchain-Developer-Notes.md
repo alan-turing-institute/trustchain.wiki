@@ -72,6 +72,15 @@ And test by running a resolution on your local machine:
 curl http://localhost:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw | json_pp
 ```
 
+### SSH config file
+To make it easier to log in to the VM, you can set-up your ssh config (`~/.ssh/config`) like this:
+```
+Host ion
+    HostName 51.104.16.53
+    User ionuser
+    IdentityFile ~/.ssh/<NAME_OF_VM_KEY>
+```
+
 ### Create a DID
 Inside `~/ion`
 ```
