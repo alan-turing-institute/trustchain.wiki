@@ -14,6 +14,8 @@ Welcome to the trustchain wiki.
  - [[Trustchain design principles | Trustchain-design-principles]]
  - [[Trustchain technical notes | Trustchain-Technical-Notes]]
  - [[Comparison between Trustchain and EIDAS | Trustchain-comparison-eidas]]
+ - [[Review of Web PKI | Trustchain:-Review-of-Web-PKI]]
+
 
 ## Development
 
