@@ -22,7 +22,7 @@ Important to make explicit the fact that chronology of uDID w.r.t. dDIDs is not 
 
 ## Constrained dDIDs
 
-This idea was inspired by our [analysis of the existing Web PKI](https://hackmd.io/2PkP1XddTTOSi_HKw7iVDg?view#S33-Surprising-Certificates) and in particular the problem of "[surprising certificates](https://datatracker.ietf.org/doc/html/draft-iab-web-pki-problems-01.txt#section-3.3)". 
+This idea was inspired by our [analysis of the existing Web PKI](https://github.com/alan-turing-institute/trustchain/wiki/Trustchain%3A-Review-of-Web-PKI) and in particular the problem of "[surprising certificates](https://datatracker.ietf.org/doc/html/draft-iab-web-pki-problems-01.txt#section-3.3)". 
 
 In the Web PKI context, a mitigation strategy against surprising certificates is for root Certification Authorities (CAs) to impose name constraints on the certificates that can be issued by their subordinate CAs. For instance, the subordinate may only be allowed to issue a certificate under a particular top-level domain. The mechanism for enforcing these constraints is via guidelines that encourage browser vendors to check for violations.
 
