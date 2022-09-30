@@ -31,7 +31,7 @@ Our aim, in the context of a decentralised PKI for digital identity, is to enfor
 The aim is to enable an upstream entity to issue a downstream DID to another (subordinate) entity that delegates permission for them to extend the chain of trust further by issuing their own dDIDs, but also imposes constraints on the nature (i.e the contents) of those dDIDs.
 
 The types of constraints imagined include:
- - dDID [delegation privileges](https://hackmd.io/Rex8VsRkSsm3fwAfMMl0gw?both#Protocol-semantics)
+ - dDID delegation privileges
  - name constraints on service endpoint URIs (or other network addresses)
  - constraints on allowed verification methods
  - constraints on the existence (or otherwise) of particular DID data & metadata parameters
