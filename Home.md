@@ -20,6 +20,7 @@ Welcome to the trustchain wiki.
 ## Development
 
 * [[ION developer notes | Trustchain-Developer-Notes]]
+* [[Algorithm flowcharts | Algorithm-flowcharts]]
 
 ## Communication
 * [[Tech Talk Part 1: Public Key Cryptography (July 5th 2022) | Tech-Talks#part-1-public-key-cryptography]]
