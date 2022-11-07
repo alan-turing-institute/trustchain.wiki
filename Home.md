@@ -1,6 +1,6 @@
 # Trustchain Wiki
 
-Welcome to the trustchain wiki.
+Welcome to the Trustchain wiki.
 
 ## Trustchain overview
 
