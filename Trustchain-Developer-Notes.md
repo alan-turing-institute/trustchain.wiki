@@ -7,15 +7,13 @@
 - Resource group: `ION_group`
 - VM: `ION`
 
-### Instructions for ION running
-TODO: note on how to start up VM on Azure portal.
-TODO: note that we remember to shut down VM in the evening.
-Recommended using tmux to get panes
-TODO: add image and
+### Restarting the ION node
+
+NOTE: Before following these instructions you will need to first start up the `ION` VM on the Azure portal (details above).
 
 #### Basic set-up
 - Terminal/tmux
-- VS code for editting documents
+- VS code for editing documents
 
 #### Steps
 1. **Login:** `ssh ionuser@51.104.16.53`
