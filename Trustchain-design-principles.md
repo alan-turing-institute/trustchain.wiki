@@ -22,6 +22,7 @@ Mainly based on Goodell & Aste.
     - No collection of data beyond what is minimally required for operation.
     - Credential provider must not learn about service used.
 1. _Trust_:
+    - The system should minimise dependence on artificial trust relationships.
     - Minimise the required trust in third parties.
     - Makes sure a system works robustly in an environment where authorities cannot be trusted.
     - Every link in the trust chain should be a recognisable entity.
