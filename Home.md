@@ -26,4 +26,3 @@ Welcome to the Trustchain wiki.
 * [[Tech Talk Part 1: Public Key Cryptography (July 5th 2022) | Tech-Talks#part-1-public-key-cryptography]]
 * [[Tech Talk Part 2: Web Public Key Infrastructure (July 19th 2022) | Tech-Talks#part-2-web-public-key-infrastructure]]
 * [[Tech Talk Part 3: Trustchain (TBD) | tech_talk_part_3]]
-* [[TDI Stand-up July 2022 | TDI_standup_28072022]]
