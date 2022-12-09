@@ -18,7 +18,7 @@ Similarly, PKd is the value associated with the `assertionMethod` property in th
 
 TODO. 
 
-Important to make explicit the fact that chronology of uDID w.r.t. dDIDs is not important; what matters is the set of keys contained (since it's the chain of signatures that makes the chain valid). However dDID timestamping may be a "trustworthiness indicator" (and is essential for validating the root transaction of course).
+Important to make explicit the fact that chronology of uDID w.r.t. dDIDs is not important; what matters is the set of keys contained (since it's the chain of signatures that makes the chain valid). However dDID timestamping may be a "trustworthiness indicator" (and is essential for validating the root transaction of course). Also mention _root_ key rotation, which is more subtle because timestamping _is_ important in that case.
 
 ## Constrained dDIDs
 
