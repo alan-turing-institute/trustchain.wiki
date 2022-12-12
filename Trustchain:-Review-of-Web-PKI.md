@@ -7,8 +7,8 @@ It contains a review the list of Technical improvements to the Web PKI from the 
 For each issue highlighted in that memo, and each of the corresponding improvements described, we evaluate the extent to which Trustchain might contribute to the desired outcome if it were applied in the Web PKI context. At the same time, we consider whether an analogous issue exists in the DID/VC context and, if so, whether Trustchain can provide any mitigation.
 
 Although Web PKI is *not* the natural context against which to judge the pros/cons of Trustchain, given the distinct nature of the two domains, the comparison is inevitable and there are many similarities. In particular, this activity was motivated by:
- - Jon Crowcroft's [comment](https://github.com/alan-turing-institute/trustworthy-id/discussions/316#discussioncomment-2428255) regarding the Certificate Transparency system, and
- - Pramod Varma's [observation](https://github.com/alan-turing-institute/trustworthy-id/discussions/316#discussioncomment-2462415) that the existing Web PKI system, which is already used in India for issuance of Verifiable Credentials at scale, could be easily and cheaply ported onto Trustchain.
+ - the observation that the portion of the existing Web PKI system which is already used in India for issuance of Verifiable Credentials at scale could be easily and cheaply ported onto Trustchain, and
+ - certain similarities between elements of Trustchain and [Certificate Transparency](https://certificate.transparency.dev/howctworks/).
 
 ## Analysis
 
