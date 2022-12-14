@@ -65,27 +65,15 @@ If the Home Office and employer (and employee) have (d)DIDs, this process could 
 - The Home Offiice (Relying Party) verify employee's employment by resolving their dDID and checking that both employee and employer can be verified back to Trustchain root.
 - Payslips can be signed by employer, sent securely (encrypted) to employee, who can then verify them and/or encrypt them and send them securely to the Home Office as proof of income. Home Office can decrypt and verify signature came from employer.
 
-### Slack access for Turing guests
-See [HackMD](https://hackmd.io/BOtcDYMMTzq7KeW1b4NiNA?view)
+### Renting a house
+It is very common for tenants to have to prove multiple claims when they move home or engage with a letting agent for the first time, such as:
+- Proof of Employment
+- Proof of Income
+- Proof of Identity
+- Proof of current/previous address
+- etc.
 
-A user (possibly a guest from outside an organisation) wants to gain access to some software system used by the organisation.
-For example, somebody leaves the Turing and wants to access the Slack workspace. Currently, this involves a frustrating process involving writing to IT to request an invitation, getting somebody from within the Turing to sponsor your request (via email or TopDesk) and provide additional details such as required access level + required channels, accepting the eventual invitation sent to your personal email and then navigating inevitable issues with Azure SSO caused by having multiple accounts.
+This can be a time-consuming and frustrating process, and can often require third-party screening services. It would be very useful if this could be done efficiently and in a verifiable manner.
 
-**Proposed alternative solution:**
-
-1. "REG member" wants to invite a guest to the Turing Slack workspace.
-2. Guest (or former employee) provide their dDID (see clarifying notes below for discussion on how this is created)
-
-Either:
-
-3. a) REG member signs the guest's "application" (a document containing guest dDID and metadata outlining access required) by way of a sponsorship, and passes this to IT who can then mint a suitable VC which can be used by guest to access required software 
-
-Or:
-
-3. b) REG member has permission to mint VC for guest and does so. This permission could have been granted by IT and may have certain limitations too
-
-
-**Notes/Questions:**
-
-1. In Christina's case, we were discussing a Turing employee that was leaving, and could have had a dDID courtesy of their employment (although, this might not be the dDID that they choose to use...). If the guest is external, a new dDID may have to be created. This could be done by the Turing, or the guest could possibly bring their own.
-2. Is the REG member granted permission to give access to guests, or do they sign a "sponsorship" for their guest and give this to IT, who then mint a new VC for the guest
+### Proof of Qualification 
+Being able to quickly and verifiably prove a qualification, such as being a medical doctor, would be useful in emergency situations. Anecdotally, there have been occasions where doctors had to wait until their credentials could be verified before being allowed to treat a patient in a medical emergency (e.g. while on an airplane)
