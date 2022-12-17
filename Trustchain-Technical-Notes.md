@@ -1,3 +1,34 @@
+## Independently Verifiable Timestamping
+
+Trustchain adopts the W3C standard for Verifiable Credentials (VCs) and specifies the precise nature of the Verifiable Data Registry which plays a central role in the [VC data model](https://www.w3.org/TR/vc-data-model/#roles). The main purpose of this data registry is to store [Decentralised Identifiers](https://www.w3.org/TR/did-core/) (DIDs) and associated DID Documents containing public key information.
+
+Two properties of the data registry employed by Trustchain are independently verifiable:
+ 1. the timestamps associated with DIDs & DID Documents,
+ 2. the content of the DID Documents.
+
+In other words, anybody who wishes to do so can verify that a particular Trustchain DID was published at a particular date/time, and that the content of the associated DID Document has not been modified since that time.
+
+Several core operations in Trustchain depend on this ability to create (DIDs) with independently verifiable timestamps, as [explained in the FAQ](https://github.com/alan-turing-institute/trustchain/wiki/Trustchain-FAQ#why-is-independently-verifiable-timestamping-important-in-trustchain).
+
+Trustchain delegates the process of DID creation and timestamping to the [Identity Overlay Network](https://identity.foundation/ion/) (ION), open source software from the Decentralized Identity Foundation. The verifiable timestamping mechanism delivered by ION, and leveraged by Trustchain, ultimately depends on the continuous and cumulative proof of work performed by the Bitcoin network. It involves embedding IPFS content identifiers (cryptographic hash digests) into Bitcoin transactions, thereby furnishing the IPFS content (DID documents, in this case) with the same timestamp as the transaction iself.
+
+Anybody can verify that a particular Bitcoin transaction is contained in a particular block by executing a series of SHA256 hash operations and comparing the result to the hash digest found inside the block header. By performing a similar process for each subsequent block, they can accurately estimate the amount of work done to produce the "strongest" (i.e. most computationally expensive) chain of blocks.
+
+Since this work would need to be re-done by anyone attempting to modify the block containing the transaction of interest, the verifier can infer a realistic estimate of the computational cost of falsifying such a timestamp. And from this computational cost, the economic cost of such an attack can be estimated.
+
+Very little computational effort is required to perform the verification, and the blockchain data structure contains all of the information needed to verify the timestamp, so no trust in any third party is required.
+
+
+At the time of writing (December 2022), the total hash rate of the Bitcoin network is >230 EH/s and the [theoretical cost](https://www.crypto51.app/) (in USD) to modify the history of the chain, as a function of the temporal depth of the attack, is as follows:
+
+| 0  | 1 hour | 1 day | 1 week | 1 month |
+|----|--------|-------|--------|---------|
+| <$1 | $656,343 | $15.8m | $110m | $473m |
+
+We can see that it is very cheap to create honest timestamps but very expensive to create deceptive ones. (In addition, any attempt at falsification would be immediately observable to all nodes on the Bitcoin network.)
+
+In this way, the timestamp on a transaction (and hence on a DID Document) can be verified in a quantitative manner by computing how expensive it would be to execute an attack to produce a deceptive timestamp.
+
 ## Downstream DIDs
 
 A downstream DID (dDID) is a decentralised identifier in which the trustworthiness of the information contained in the corresponding DID document is attested to by an upstream entity, whose identity is itself represented by an upstream DID (uDID). The act of creating a dDID is an assertion, on the part of the upstream entity, of their confidence in the trustworthiness of the identifying information contained in the dDID document. In particular, it is an assertion that downstream entity is in sole possession of the private keys corresponding to the public keys found in the dDID document.
