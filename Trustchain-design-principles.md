@@ -24,7 +24,6 @@ Mainly based on Goodell & Aste.
 1. _Trust_:
     - The system should minimise dependence on artificial trust relationships.
     - Minimise the required trust in third parties.
-    - Makes sure a system works robustly in an environment where authorities cannot be trusted.
     - Every link in the trust chain should be a recognisable entity.
     - No non-consensual trust relationships should be imposed.
     - Users at all levels should be able to independently and cryptographically verify the information on which trust relationships are based.
