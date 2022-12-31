@@ -39,6 +39,7 @@ Mainly based on Goodell & Aste.
     - Users must know that identifiers do not contain personally identifying information.
     - No exceptional access for authorities (no "backdoors").
 1. _Accessibility without coercion_
+    - Protocols, not platforms
     - Open access for all
     - Consensual trust relationships should be realisable without needing permission from an authority
     - Identity services should be opt-in
