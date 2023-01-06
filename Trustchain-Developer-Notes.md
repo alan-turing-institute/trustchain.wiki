@@ -69,6 +69,14 @@ And test by running a resolution on your local machine:
 ```
 curl http://localhost:3000/identifiers/did:ion:test:EiClWZ1MnE8PHjH6y4e4nCKgtKnI1DK1foZiP61I86b6pw | json_pp
 ```
+In order to run the full suite of Trustchain integration tests, you will need to port forward not only the ION server but also the MongoDB server (port 27017) and Bitcoin Core JSON-RPC server (port 18332 for testnet or 8332 for mainnet):
+```
+ssh -N -L 27017:localhost:27017 ionuser@51.104.16.53
+```
+and
+```
+ssh -N -L 18332:localhost:18332 ionuser@51.104.16.53
+```
 
 ### SSH config file
 To make it easier to log in to the VM, you can set-up your ssh config (`~/.ssh/config`) like this:
