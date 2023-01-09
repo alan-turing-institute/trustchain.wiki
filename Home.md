@@ -4,9 +4,9 @@ Welcome to the Trustchain wiki.
 
 ## Trustchain overview
 
-* [[Trustchain proposal | Trustchain-proposal]]
 * [[Trustchain synopsis | Trustchain-synopsis]]
 * [[Trustchain FAQ | Trustchain-FAQ]]
+* [[Trustchain proposal | Trustchain-proposal]]
 
 
 ## Phase 0
