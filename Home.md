@@ -24,6 +24,7 @@ Welcome to the Trustchain wiki.
 * [[Algorithm flowcharts | Algorithm-flowcharts]]
 
 ## Communication
-* [[Tech Talk Part 1: Public Key Cryptography (July 5th 2022) | Tech-Talks#part-1-public-key-cryptography]]
-* [[Tech Talk Part 2: Web Public Key Infrastructure (July 19th 2022) | Tech-Talks#part-2-web-public-key-infrastructure]]
-* [[Tech Talk Part 3: Trustchain (TBD) | tech_talk_part_3]]
+* [Video] [Workshop presentation of Trustchain concept with CLI demo (Dec 2022)](https://www.youtube.com/watch?v=z8LYAnkaKRg&list=PLuD_SqLtxSdXIOfwf9itoKjKJ4OOE139c&index=6&ab_channel=TheAlanTuringInstitute)
+* [Slides] [[Tech Talk Part 1: Public Key Cryptography (July 5th 2022) | Tech-Talks#part-1-public-key-cryptography]]
+* [Slides] [[Tech Talk Part 2: Web Public Key Infrastructure (July 19th 2022) | Tech-Talks#part-2-web-public-key-infrastructure]]
+* [Slides] [[Tech Talk Part 3: Trustchain (TBD) | tech_talk_part_3]]
