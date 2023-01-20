@@ -85,6 +85,9 @@ Host ion
     HostName 51.104.16.53
     User ionuser
     IdentityFile ~/.ssh/<NAME_OF_VM_KEY>
+    LocalForward 3000 localhost:3000
+    LocalForward 18332 localhost:18332
+    LocalForward 27017 localhost:27017
 ```
 
 ### Create a DID
