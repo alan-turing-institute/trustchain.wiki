@@ -229,7 +229,7 @@ The Trustchain model is a radical departure from the existing PKI governance mod
 
 ## Summary
 
-This final section recaps and highlights the most significant potential benefits of Trustchain as a decentralised alternative to the Web PKI for digial identity applications. They are:
+This final section recaps and highlights the most significant potential benefits of Trustchain as a decentralised alternative to the Web PKI for digital identity applications. They are:
  - The Trustchain system, software and infrastructure are entirely open access and open source, enabling an ecosystem to develop in which incentives are aligned. For instance, revocation checking is done not by a select group of monitors but by *everybody who cares* about the status of a certificate, and tools/mechanisms for revocation checking need not be proprietary, they can be developed by *anybody*. The same is true of tools needed for automation of other routine tasks such as certificate renewal.
  - Verifiable timestamping eliminates the issue of time synchronisation. It provides a canonical ordering that can be used to correctly discriminate between an original (valid) certificate versus a "surprising" (invalid) one published subsequently, even if the latter has a legitimate signature.
  - The entities in the chain are recognisable to the user, so they can judge both their individual trustworthiness *and* their congruity in that particular chain of trust. 
