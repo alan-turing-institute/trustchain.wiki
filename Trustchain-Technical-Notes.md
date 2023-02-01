@@ -37,7 +37,7 @@ In a dDID the [DID subject](https://www.w3.org/TR/did-core/#did-subject) refers 
 
 The signature of controller is stored in the [DID Document Metadata](https://w3c-ccg.github.io/did-resolution/#output-documentmetadata). 
 
-This signature represents an assertion by the upstream entity and therefore the public key with which the signature can be verified must be that contained in the [`assertionMethod`](https://www.w3.org/TR/did-core/#assertion) property of the uDID. That is, for verification purposes, the dDID is treated in exactly the same way as a Verifiable Credential (VC) issued by the upstream entity; the proof contained in the dDID document metadata effectively makes the dDID into a VC in which the subject is the downstream entity.
+This signature represents an assertion by the upstream entity and therefore the public key with which the signature can be verified must be that contained in the [`assertionMethod`](https://www.w3.org/TR/did-core/#assertion) property of the uDID. That is, for verification purposes, the dDID is treated in exactly the same way as a Verifiable Credential (VC) issued by the upstream entity; the proof contained in the dDID document metadata conceptually makes the dDID into a credential in which the subject is the downstream entity.
 
 ![dDID Anatomy](https://i.imgur.com/ptRqfiZ.png)
 
