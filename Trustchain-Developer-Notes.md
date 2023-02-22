@@ -109,6 +109,7 @@ Host ion
     LocalForward 3000 localhost:3000
     LocalForward 18332 localhost:18332
     LocalForward 27017 localhost:27017
+    LocalForward 5001 localhost:5001
 ```
 
 ### Create a DID
