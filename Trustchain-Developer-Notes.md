@@ -30,7 +30,7 @@ tail -f /data/.bitcoin/testnet3/debug.log
 ssh ion
 cd ion
 npm run bitcoin
-# Open new tab, wait until previous command has caught up
+# Open new tab, wait until previous command has initialized
 ssh ion
 cd ion
 npm run core
