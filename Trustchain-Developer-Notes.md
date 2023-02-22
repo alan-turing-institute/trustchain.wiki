@@ -15,6 +15,27 @@ NOTE: Before following these instructions you will need to first start up the `I
 - Terminal/tmux
 - VS code for editing documents
 
+#### Quick version
+Below is a quick-start version of the ION start-up instructions:
+```bash
+# Open new terminal
+ssh ion
+ipfs daemon
+# Open new tab
+ssh ion
+sudo systemctl start mongod
+bitcoind -daemon
+tail -f /data/.bitcoin/testnet3/debug.log
+# Open new tab, wait until progress is 1.0000
+ssh ion
+cd ion
+npm run bitcoin
+# Open new tab, wait until previous command has caught up
+ssh ion
+cd ion
+npm run core
+```
+
 #### Steps
 1. **Login:** `ssh ionuser@51.104.16.53`
 2. **Start IPFS:** `ipfs daemon`
