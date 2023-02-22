@@ -7,8 +7,7 @@ These use cases were chosen following a review of the W3C standards documents fo
 1. Proof of age
 2. Digital degree certificate
 3. Cross-border verification
-4. Visa application sponsorship
-5. Slack access for Turing guests
+4. Secondary use cases
 
 ## Primary Use Cases
 
@@ -77,3 +76,9 @@ This can be a time-consuming and frustrating process, and can often require thir
 
 ### Proof of Qualification 
 Being able to quickly and verifiably prove a qualification, such as being a medical doctor, would be useful in emergency situations. Anecdotally, there have been occasions where doctors had to wait until their credentials could be verified before being allowed to treat a patient in a medical emergency (e.g. while on an airplane)
+
+### Data Protection Training
+Organisations frequently require their members/employees to complete Data Protection and/or cybersecurity training. This can result in individuals who are associated with multiple organisations spending significant amounts of time repeating very similar training programmes. Verifiable Credentials issued by trusted organisations could prove completion of recognised programmes, and avoid the need to repeat the training multiple times.
+
+### Background checks
+Some roles require extensive background checks, which are costly to complete. Trustchain could allow organisations to verify that an individual's background check had already been attested to by a trusted organisation.
