@@ -20,7 +20,7 @@ Welcome to the Trustchain wiki.
 
 ## Development
 
-* [[ION developer notes | Trustchain-Developer-Notes]]
+* [[Trustchain developer notes | Trustchain-Developer-Notes]]
 * [[Algorithm flowcharts | Algorithm-flowcharts]]
 
 ## Communication
