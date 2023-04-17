@@ -58,7 +58,7 @@ Bitcoin's chain of proof of work enables anyone to verify that they haven't miss
 
 Verifiers can therefore be certain that they have received all revocation notifications up to a given time.
 
-### Q: Isn't Bitcoin wasteful, and does Trustchain contribute to Bitcoin's energy consumption?
+### Q: Isn't Bitcoin wasteful? Does Trustchain contribute to Bitcoin's energy consumption?
 
 The Bitcoin protocol employs the proof of work (PoW) mechanism to achieve consensus across a peer-to-peer network regarding the order of monetary transactions. This enables it to solve the [double-spending problem](https://en.wikipedia.org/wiki/Double-spending) without the need for any central authority. The result is a signal that is unforgeably costly to produce and can be independently verified by anybody.
 
