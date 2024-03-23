@@ -53,6 +53,22 @@ These renewed attestations should be included in the same batch of DID operation
 
 Attestations made with keys that are common to both the original and updated uDID need not be renewed, as there will still exist a verifiable chain of attestations via the new path. In this case the dDID will be older than the uDID, but the attestation remains valid because the chronological order in which upstream and downstream DIDs are published is unimportant; what matters is that the signature on the dDID can be verified using a key in the uDID.
 
+## Root DID Key Rotation
+
+Root DID key rotation is more subtle than regular uDID key rotation (considered above) because here the chronological order of events does matter. An updated root DID will have a timestamp that differs from the generally accepted root event time and therefore, even if all downstream attestations are re-instated, every dDID verification attempt will fail.
+
+The solution is to slightly relax the condition for a root DID to be considered valid. It will be valid if *either*:
+ - its timestamp matches the known root event time, *or*
+ - its chain of update (or recovery) operations can be traced back to a DID whose timestamp matches the root event time.
+
+## Root DID Update and Recovery Secrets
+
+If the root DID update secret is compromised then an attacker could insert their own keys and/or remove the legitimate keys in an updated root DID document. The only defense against such an attack would be to use the recovery secret to recover the root DID (with a new update secret).
+
+If the root DID recovery secret is compromised then an attacker could acquire complete and irrevocable control over the contents of the root DID document. In that case the whole network must be abandoned.
+
+However, both of these risks can be reduced dramatically by including multiple secrets in the pre-image of the update and recovery commitments and then dividing those secrets among multiple parties. Any update or recovery operation would then require the cooporation of several different parties and therefore the compromise of any one (or small number) of the secrets would not result in a vulnerability.
+
 ## Constrained dDIDs
 
 This idea was inspired by our [analysis of the existing Web PKI](https://github.com/alan-turing-institute/trustchain/wiki/Trustchain%3A-Review-of-Web-PKI) and in particular the problem of "[surprising certificates](https://datatracker.ietf.org/doc/html/draft-iab-web-pki-problems-01.txt#section-3.3)". 
