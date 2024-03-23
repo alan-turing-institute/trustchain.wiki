@@ -45,11 +45,13 @@ Here the public key PKu is value associated with the `assertionMethod` property 
 
 Similarly, PKd is the value associated with the `assertionMethod` property in the dDID. It provides the verification method for further dDIDs and/or VCs issued by the downstream entity.
 
-## uDID Key Rotation 
+## Upstream DID Key Rotation 
 
-TODO. 
+When keys are rotated in an upstream DID, attestations that depend on the expiring keys must be reinstated using the new keys if the same network structure is to be preserved.
 
-Important to make explicit the fact that chronology of uDID w.r.t. dDIDs is not important; what matters is the set of keys contained (since it's the chain of signatures that makes the chain valid). However dDID timestamping may be a "trustworthiness indicator" (and is essential for validating the root transaction of course). Also mention _root_ key rotation, which is more subtle because timestamping _is_ important in that case.
+These renewed attestations should be included in the same batch of DID operations as the uDID update operation itself, to avoid any interruption to the services provided by the Trustchain infrastructure.
+
+Attestations made with keys that are common to both the original and updated uDID need not be renewed, as there will still exist a verifiable chain of attestations via the new path. In this case the dDID will be older than the uDID, but the attestation remains valid because the chronological order in which upstream and downstream DIDs are published is unimportant; what matters is that the signature on the dDID can be verified using a key in the uDID.
 
 ## Constrained dDIDs
 
