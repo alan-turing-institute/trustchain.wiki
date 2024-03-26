@@ -63,9 +63,9 @@ The solution is to slightly relax the condition for a root DID to be considered 
 
 ## Root DID Update and Recovery Secrets
 
-If the root DID update secret is compromised then an attacker could insert their own keys and/or remove the legitimate keys in an updated root DID document. The only defense against such an attack would be to use the recovery secret to recover the root DID (with a new update secret).
+If the root DID update secret is compromised then an attacker could insert their own keys and/or remove the legitimate keys in an updated root DID document. The only defence against such an attack would be to use the recovery secret to recover the root DID (with a new update secret).
 
-If the root DID recovery secret is compromised then an attacker could acquire complete and irrevocable control over the contents of the root DID document. In that case the whole network must be abandoned.
+If the root DID recovery secret is compromised then an attacker could acquire complete and irrevocable control over the contents of the root DID document. The only defence in that case would be for the genuine root entity to execute the recovery operation first, thereby introducing a new recovery secret. Otherwise the whole network must be abandoned.
 
 However, both of these risks can be reduced dramatically by including multiple secrets in the pre-image of the update and recovery commitments and then dividing those secrets among multiple parties. Any update or recovery operation would then require the cooporation of several different parties and therefore the compromise of any one (or small number) of the secrets would not result in a vulnerability.
 
